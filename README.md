@@ -1,4 +1,4 @@
-[![ALBINPRAVEEN](https://github-production-user-asset-6210df.s3.amazonaws.com/68139513/237881618-7582da0c-f3a0-4d4f-afac-a7801e5596f0.jpg)](https://albinpraveen.is-a.dev)
+[![ALBINPRAVEEN](https://github-production-user-asset-6210df.s3.amazonaws.com/68139513/237881618-7582da0c-f3a0-4d4f-afac-a7801e5596f0.jpg)](https://albinpraveen.com)
 <h1 style="color: #44AEFB;">Hi I'm  👨🏻‍💻 ALBIN PRAVEEN </h1>
 <img align="right" alt="Coding" width="400" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif">
 
@@ -7,8 +7,8 @@
 - 👯 I’m looking to collaborate on new projects
 - 🌱 I’m currently learning
 - 💬 Ask me about Cyber Security, Ethical Hacking, Programming 
-- 👨‍💻 Take a look at some of my best projects at [Project Section](https://albinpraveen.is-a.dev/#Projects)
-- 📄 Know more about me at [albinpraveen.is-a.dev](https://albinpraveen.is-a.dev)
+- 👨‍💻 Take a look at some of my best projects at [Project Section](https://albinpraveen.com/#Projects)
+- 📄 Know more about me at [albinpraveen.com](https://albinpraveen.com)
 - 📫 How to reach me: [hi@albinpraveen.com](mailto:hi@albinpraveen.com)
 
 
@@ -29,7 +29,7 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ## 🔗 Links
-- Visit my website at [albinpraveen.is-a.dev](https://albinpraveen.is-a.dev)
+- Visit my website at [albinpraveen.com](https://albinpraveen.com)
 - Connect with me on [Instagram](https://instagram.com/i_am_albin_praveen)
 - Check out my projects on [GitHub](https://github.com/albinpraveen)
 
